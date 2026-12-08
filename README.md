@@ -8,6 +8,6 @@
 [デモを見る](https://tanehashi0512.github.io/TUS-PAD/) · [ソースを見る](https://github.com/tanehashi0512/TUS-PAD)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./codex-stats-dark.svg">
-  <img alt="Codexの使用統計" src="./codex-stats-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanehashi0512/tanehashi0512/main/codex-stats-dark.svg?v=dfe12d0">
+  <img alt="Codexの使用統計" src="https://raw.githubusercontent.com/tanehashi0512/tanehashi0512/main/codex-stats-light.svg?v=dfe12d0">
 </picture>
